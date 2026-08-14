@@ -1,11 +1,11 @@
 {
   "name": "LakApp \u2022 Libas NHS Student Hub",
   "short_name": "LakApp",
-  "description": "Visual and interactive Libas National High School Student Handbook",
+  "description": "Libas National High School interactive student handbook",
   "start_url": "./",
   "display": "standalone",
-  "background_color": "#f3f7f5",
-  "theme_color": "#0b4d3b",
+  "background_color": "#F6F9FF",
+  "theme_color": "#0F4AD4",
   "orientation": "portrait-primary",
   "icons": [
     {
